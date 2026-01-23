@@ -1,10 +1,86 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Global Enterprise Ventures Holding B.V.</title>
-  </head>
-  <body>
-    <h1>Live</h1>
-  </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEVH - Global Enterprise Ventures Holding B.V.</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body, html {
+            height: 100%;
+            width: 100%;
+            background-color: #ffffff;
+            /* The "Corporate" Font Stack */
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            -webkit-font-smoothing: antialiased; /* Makes text sharper on Mac */
+        }
+
+        /* Layout: Flexbox to center everything vertically and horizontally */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem; /* Padding for mobile screens */
+        }
+
+        /* Container for content */
+        .container {
+            text-align: center;
+            max-width: 600px;
+        }
+
+        /* Typography Styles matching the image */
+        h1 {
+            font-size: 6rem; /* Large acronym */
+            font-weight: 500;
+            color: #000000;
+            letter-spacing: -2px; /* Slight tightening for that modern look */
+            margin-bottom: 1.5rem;
+            line-height: 1;
+        }
+
+        p.company-name {
+            font-size: 1.5rem;
+            color: #4a5568; /* Dark grey */
+            font-weight: 400;
+            margin-bottom: 3rem; /* Space between name and email */
+        }
+
+        a.email {
+            font-size: 1.1rem;
+            color: #a0aec0; /* Light grey */
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a.email:hover {
+            color: #4a5568; /* Darkens slightly on hover */
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 4rem; /* Smaller acronym on mobile */
+            }
+            p.company-name {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="container">
+        <h1>GEVH</h1>
+        <p class="company-name">Global Enterprise Ventures Holding B.V.</p>
+        <a href="mailto:mail@gevh.nl" class="email">mail@gevh.nl</a>
+    </main>
+
+</body>
 </html>
